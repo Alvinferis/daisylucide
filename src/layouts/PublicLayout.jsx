@@ -10,7 +10,8 @@ const PublicLayout = () => {
         
         <Navbar/>
        
-        <main className='flex-1'><Outlet/></main>
+        <main className='flex flex-1'>
+        <Outlet/></main>
         
         <Footer/>
     </div>
